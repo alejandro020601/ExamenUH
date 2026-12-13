@@ -8,7 +8,7 @@ namespace Banco.CapaDatos
     {
         public static SqlConnection ObtenerConexion()
         {
-            ConnectionStringSettings configuracion = ConfigurationManager.ConnectionStrings["conexion"];
+            ConnectionStringSettings configuracion = ConfigurationManager.ConnectionStrings["ConexionDB"];
             if (configuracion == null)
             {
                 throw new InvalidOperationException("No se encontro la cadena de conexion 'conexion' en Web.config.");
