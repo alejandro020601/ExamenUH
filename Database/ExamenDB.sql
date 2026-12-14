@@ -223,6 +223,7 @@ INSERT INTO Respuesta (IdPregunta, Descripcion, Correcta) VALUES (20, 'Bayern MÃ
 
 -- 3. PROCEDIMIENTOS ALMACENADOS: ROLES
 
+GO
 CREATE PROCEDURE sp_Roles_Listar
 
 AS
