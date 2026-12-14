@@ -7,7 +7,7 @@
         <asp:HiddenField ID="hfIdUsuario" runat="server" Value="0" />
         <div class="form-grid">
             <div class="form-group"><label>Correo electronico</label><asp:TextBox ID="txtCorreo" runat="server" CssClass="input" MaxLength="120" /></div>
-            <div class="form-group"><label>Contrasena</label><asp:TextBox ID="txtClave" runat="server" CssClass="input"/><span class="small muted">Al editar, escriba la nueva contrasena del usuario.</span></div>
+            <div class="form-group"><label>Contrasena</label><asp:TextBox ID="txtClave" runat="server" CssClass="input" TextMode="Password"/><span class="small muted">Al editar, escriba la nueva contrasena del usuario.</span></div>
             <div class="form-group"><label>Persona</label><asp:DropDownList ID="ddlPersona" runat="server" CssClass="select" /></div>
             <div class="form-group"><label>Rol</label><asp:DropDownList ID="ddlRol" runat="server" CssClass="select" /></div>
         </div>
