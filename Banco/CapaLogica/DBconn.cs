@@ -1,20 +1,16 @@
-﻿using System;
-using System.Collections.Generic;
+﻿using System.Configuration;
 using System.Data.SqlClient;
-using System.Linq;
-using System.Web;
 
-namespace Banco.Capa_Logica
+namespace Banco.CapaLogica
 {
-    public class DBconn
+    public class DBConexion
     {
-        public static SqlConnection obtenerConexion()
+        public static SqlConnection ObtenerConexion()
         {
-            string s = System.Configuration.ConfigurationManager.ConnectionStrings["conexion"].ConnectionString;
-            SqlConnection conexion = new SqlConnection(s);
+            string cadena = ConfigurationManager.ConnectionStrings["conexion"].ConnectionString;
+            SqlConnection conexion = new SqlConnection(cadena);
             conexion.Open();
             return conexion;
         }
-
     }
 }
