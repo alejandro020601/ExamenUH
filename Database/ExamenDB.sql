@@ -1,8 +1,3 @@
--- Plataforma de examenes ExamenDB.
--- Script para ejecutar completo en una base de datos limpia.
--- Se utilizan instrucciones basicas vistas en el curso: CREATE TABLE, PK, FK,
--- IDENTITY, CHECK, SELECT, INSERT, UPDATE, DELETE y CREATE PROCEDURE.
-
 CREATE DATABASE ExamenDB;
 GO
 USE ExamenDB;
@@ -103,106 +98,128 @@ INSERT INTO Persona (Nombre, IdTipo) VALUES ('Estudiante de prueba', 1);
 INSERT INTO Usuarios (Correo, ClaveHash, IdRol, IdPersona, Activo) VALUES ('admin@examen.local', 'PrP+ZrMeO00Q+nC1ytSccRIpSvauTkdqHEBRVdRaoSE=', 1, 1, 1);
 INSERT INTO Usuarios (Correo, ClaveHash, IdRol, IdPersona, Activo) VALUES ('alumno@examen.local', 'ijtWosBwTvncS4J/BR4qidsBnpvruS5FqAQAVTtpILE=', 2, 2, 1);
 
-INSERT INTO Pregunta (Descripcion, Activa) VALUES ('¿Cuánto es 2 + 2?', 1);
-INSERT INTO Respuesta (IdPregunta, Descripcion, Correcta) VALUES (1, '3', 0);
-INSERT INTO Respuesta (IdPregunta, Descripcion, Correcta) VALUES (1, '4', 1);
-INSERT INTO Respuesta (IdPregunta, Descripcion, Correcta) VALUES (1, '5', 0);
-INSERT INTO Respuesta (IdPregunta, Descripcion, Correcta) VALUES (1, '6', 0);
-INSERT INTO Pregunta (Descripcion, Activa) VALUES ('¿Cuánto es 5 × 3?', 1);
-INSERT INTO Respuesta (IdPregunta, Descripcion, Correcta) VALUES (2, '8', 0);
-INSERT INTO Respuesta (IdPregunta, Descripcion, Correcta) VALUES (2, '10', 0);
-INSERT INTO Respuesta (IdPregunta, Descripcion, Correcta) VALUES (2, '15', 1);
-INSERT INTO Respuesta (IdPregunta, Descripcion, Correcta) VALUES (2, '20', 0);
-INSERT INTO Pregunta (Descripcion, Activa) VALUES ('¿Cuál es la capital de Costa Rica?', 1);
-INSERT INTO Respuesta (IdPregunta, Descripcion, Correcta) VALUES (3, 'Heredia', 0);
-INSERT INTO Respuesta (IdPregunta, Descripcion, Correcta) VALUES (3, 'Cartago', 0);
-INSERT INTO Respuesta (IdPregunta, Descripcion, Correcta) VALUES (3, 'San José', 1);
-INSERT INTO Respuesta (IdPregunta, Descripcion, Correcta) VALUES (3, 'Alajuela', 0);
-INSERT INTO Pregunta (Descripcion, Activa) VALUES ('¿Cuántos días tiene una semana?', 1);
-INSERT INTO Respuesta (IdPregunta, Descripcion, Correcta) VALUES (4, '5', 0);
-INSERT INTO Respuesta (IdPregunta, Descripcion, Correcta) VALUES (4, '6', 0);
-INSERT INTO Respuesta (IdPregunta, Descripcion, Correcta) VALUES (4, '7', 1);
-INSERT INTO Respuesta (IdPregunta, Descripcion, Correcta) VALUES (4, '8', 0);
-INSERT INTO Pregunta (Descripcion, Activa) VALUES ('¿Cuánto es 10 - 4?', 1);
-INSERT INTO Respuesta (IdPregunta, Descripcion, Correcta) VALUES (5, '4', 0);
-INSERT INTO Respuesta (IdPregunta, Descripcion, Correcta) VALUES (5, '5', 0);
-INSERT INTO Respuesta (IdPregunta, Descripcion, Correcta) VALUES (5, '6', 1);
-INSERT INTO Respuesta (IdPregunta, Descripcion, Correcta) VALUES (5, '7', 0);
-INSERT INTO Pregunta (Descripcion, Activa) VALUES ('¿Cuál es el resultado de 8 ÷ 2?', 1);
-INSERT INTO Respuesta (IdPregunta, Descripcion, Correcta) VALUES (6, '2', 0);
-INSERT INTO Respuesta (IdPregunta, Descripcion, Correcta) VALUES (6, '3', 0);
-INSERT INTO Respuesta (IdPregunta, Descripcion, Correcta) VALUES (6, '4', 1);
-INSERT INTO Respuesta (IdPregunta, Descripcion, Correcta) VALUES (6, '5', 0);
-INSERT INTO Pregunta (Descripcion, Activa) VALUES ('¿Qué tipo de dato representa verdadero o falso?', 1);
-INSERT INTO Respuesta (IdPregunta, Descripcion, Correcta) VALUES (7, 'int', 0);
-INSERT INTO Respuesta (IdPregunta, Descripcion, Correcta) VALUES (7, 'string', 0);
-INSERT INTO Respuesta (IdPregunta, Descripcion, Correcta) VALUES (7, 'bool', 1);
-INSERT INTO Respuesta (IdPregunta, Descripcion, Correcta) VALUES (7, 'float', 0);
-INSERT INTO Pregunta (Descripcion, Activa) VALUES ('¿Qué palabra se utiliza para crear un objeto en C#?', 1);
-INSERT INTO Respuesta (IdPregunta, Descripcion, Correcta) VALUES (8, 'new', 1);
-INSERT INTO Respuesta (IdPregunta, Descripcion, Correcta) VALUES (8, 'class', 0);
-INSERT INTO Respuesta (IdPregunta, Descripcion, Correcta) VALUES (8, 'void', 0);
-INSERT INTO Respuesta (IdPregunta, Descripcion, Correcta) VALUES (8, 'static', 0);
-INSERT INTO Pregunta (Descripcion, Activa) VALUES ('¿Qué instrucción permite consultar datos en SQL?', 1);
-INSERT INTO Respuesta (IdPregunta, Descripcion, Correcta) VALUES (9, 'INSERT', 0);
-INSERT INTO Respuesta (IdPregunta, Descripcion, Correcta) VALUES (9, 'SELECT', 1);
-INSERT INTO Respuesta (IdPregunta, Descripcion, Correcta) VALUES (9, 'UPDATE', 0);
-INSERT INTO Respuesta (IdPregunta, Descripcion, Correcta) VALUES (9, 'DELETE', 0);
-INSERT INTO Pregunta (Descripcion, Activa) VALUES ('¿Qué instrucción agrega registros a una tabla?', 1);
-INSERT INTO Respuesta (IdPregunta, Descripcion, Correcta) VALUES (10, 'SELECT', 0);
-INSERT INTO Respuesta (IdPregunta, Descripcion, Correcta) VALUES (10, 'DELETE', 0);
-INSERT INTO Respuesta (IdPregunta, Descripcion, Correcta) VALUES (10, 'INSERT', 1);
-INSERT INTO Respuesta (IdPregunta, Descripcion, Correcta) VALUES (10, 'WHERE', 0);
-INSERT INTO Pregunta (Descripcion, Activa) VALUES ('¿Qué significa PK en una base de datos?', 1);
-INSERT INTO Respuesta (IdPregunta, Descripcion, Correcta) VALUES (11, 'Llave primaria', 1);
-INSERT INTO Respuesta (IdPregunta, Descripcion, Correcta) VALUES (11, 'Llave foránea', 0);
-INSERT INTO Respuesta (IdPregunta, Descripcion, Correcta) VALUES (11, 'Columna calculada', 0);
-INSERT INTO Respuesta (IdPregunta, Descripcion, Correcta) VALUES (11, 'Procedimiento', 0);
-INSERT INTO Pregunta (Descripcion, Activa) VALUES ('¿Qué significa FK en una base de datos?', 1);
-INSERT INTO Respuesta (IdPregunta, Descripcion, Correcta) VALUES (12, 'Llave primaria', 0);
-INSERT INTO Respuesta (IdPregunta, Descripcion, Correcta) VALUES (12, 'Llave foránea', 1);
-INSERT INTO Respuesta (IdPregunta, Descripcion, Correcta) VALUES (12, 'Índice', 0);
-INSERT INTO Respuesta (IdPregunta, Descripcion, Correcta) VALUES (12, 'Vista', 0);
-INSERT INTO Pregunta (Descripcion, Activa) VALUES ('¿Qué control permite escribir texto en Web Forms?', 1);
-INSERT INTO Respuesta (IdPregunta, Descripcion, Correcta) VALUES (13, 'Label', 0);
-INSERT INTO Respuesta (IdPregunta, Descripcion, Correcta) VALUES (13, 'TextBox', 1);
-INSERT INTO Respuesta (IdPregunta, Descripcion, Correcta) VALUES (13, 'Button', 0);
-INSERT INTO Respuesta (IdPregunta, Descripcion, Correcta) VALUES (13, 'GridView', 0);
-INSERT INTO Pregunta (Descripcion, Activa) VALUES ('¿Qué evento se ejecuta al presionar un botón?', 1);
-INSERT INTO Respuesta (IdPregunta, Descripcion, Correcta) VALUES (14, 'Page_Load', 0);
-INSERT INTO Respuesta (IdPregunta, Descripcion, Correcta) VALUES (14, 'Click', 1);
-INSERT INTO Respuesta (IdPregunta, Descripcion, Correcta) VALUES (14, 'SelectedIndex', 0);
-INSERT INTO Respuesta (IdPregunta, Descripcion, Correcta) VALUES (14, 'DataBind', 0);
-INSERT INTO Pregunta (Descripcion, Activa) VALUES ('¿Qué lenguaje define los estilos de una página web?', 1);
-INSERT INTO Respuesta (IdPregunta, Descripcion, Correcta) VALUES (15, 'HTML', 0);
-INSERT INTO Respuesta (IdPregunta, Descripcion, Correcta) VALUES (15, 'SQL', 0);
-INSERT INTO Respuesta (IdPregunta, Descripcion, Correcta) VALUES (15, 'CSS', 1);
-INSERT INTO Respuesta (IdPregunta, Descripcion, Correcta) VALUES (15, 'C#', 0);
-INSERT INTO Pregunta (Descripcion, Activa) VALUES ('¿Qué método se utiliza para leer la siguiente fila de SqlDataReader?', 1);
-INSERT INTO Respuesta (IdPregunta, Descripcion, Correcta) VALUES (16, 'Read()', 1);
-INSERT INTO Respuesta (IdPregunta, Descripcion, Correcta) VALUES (16, 'Open()', 0);
-INSERT INTO Respuesta (IdPregunta, Descripcion, Correcta) VALUES (16, 'Close()', 0);
-INSERT INTO Respuesta (IdPregunta, Descripcion, Correcta) VALUES (16, 'Add()', 0);
-INSERT INTO Pregunta (Descripcion, Activa) VALUES ('¿Qué método ejecuta una consulta que devuelve filas?', 1);
-INSERT INTO Respuesta (IdPregunta, Descripcion, Correcta) VALUES (17, 'ExecuteNonQuery()', 0);
-INSERT INTO Respuesta (IdPregunta, Descripcion, Correcta) VALUES (17, 'ExecuteReader()', 1);
-INSERT INTO Respuesta (IdPregunta, Descripcion, Correcta) VALUES (17, 'Close()', 0);
-INSERT INTO Respuesta (IdPregunta, Descripcion, Correcta) VALUES (17, 'Open()', 0);
-INSERT INTO Pregunta (Descripcion, Activa) VALUES ('¿Qué palabra se utiliza para declarar una clase?', 1);
-INSERT INTO Respuesta (IdPregunta, Descripcion, Correcta) VALUES (18, 'object', 0);
-INSERT INTO Respuesta (IdPregunta, Descripcion, Correcta) VALUES (18, 'new', 0);
-INSERT INTO Respuesta (IdPregunta, Descripcion, Correcta) VALUES (18, 'class', 1);
-INSERT INTO Respuesta (IdPregunta, Descripcion, Correcta) VALUES (18, 'return', 0);
-INSERT INTO Pregunta (Descripcion, Activa) VALUES ('¿Qué instrucción permite tomar una decisión?', 1);
-INSERT INTO Respuesta (IdPregunta, Descripcion, Correcta) VALUES (19, 'if', 1);
-INSERT INTO Respuesta (IdPregunta, Descripcion, Correcta) VALUES (19, 'using', 0);
-INSERT INTO Respuesta (IdPregunta, Descripcion, Correcta) VALUES (19, 'namespace', 0);
-INSERT INTO Respuesta (IdPregunta, Descripcion, Correcta) VALUES (19, 'class', 0);
-INSERT INTO Pregunta (Descripcion, Activa) VALUES ('¿Qué estructura permite repetir instrucciones mientras se cumpla una condición?', 1);
-INSERT INTO Respuesta (IdPregunta, Descripcion, Correcta) VALUES (20, 'if', 0);
-INSERT INTO Respuesta (IdPregunta, Descripcion, Correcta) VALUES (20, 'while', 1);
-INSERT INTO Respuesta (IdPregunta, Descripcion, Correcta) VALUES (20, 'return', 0);
-INSERT INTO Respuesta (IdPregunta, Descripcion, Correcta) VALUES (20, 'new', 0);
+-- 2. DATOS INICIALES
+
+-- Preguntas de fútbol europeo: torneos de selecciones y Liga de Campeones desde 2000.
+INSERT INTO Pregunta (Descripcion, Activa) VALUES ('¿Qué selección ganó la Eurocopa de 2000?', 1);
+INSERT INTO Respuesta (IdPregunta, Descripcion, Correcta) VALUES (1, 'Italia', 0);
+INSERT INTO Respuesta (IdPregunta, Descripcion, Correcta) VALUES (1, 'Francia', 1);
+INSERT INTO Respuesta (IdPregunta, Descripcion, Correcta) VALUES (1, 'Portugal', 0);
+INSERT INTO Respuesta (IdPregunta, Descripcion, Correcta) VALUES (1, 'Países Bajos', 0);
+
+INSERT INTO Pregunta (Descripcion, Activa) VALUES ('¿Qué selección ganó la Eurocopa de 2004?', 1);
+INSERT INTO Respuesta (IdPregunta, Descripcion, Correcta) VALUES (2, 'República Checa', 0);
+INSERT INTO Respuesta (IdPregunta, Descripcion, Correcta) VALUES (2, 'Portugal', 0);
+INSERT INTO Respuesta (IdPregunta, Descripcion, Correcta) VALUES (2, 'Grecia', 1);
+INSERT INTO Respuesta (IdPregunta, Descripcion, Correcta) VALUES (2, 'España', 0);
+
+INSERT INTO Pregunta (Descripcion, Activa) VALUES ('¿Qué selección ganó la Eurocopa de 2008?', 1);
+INSERT INTO Respuesta (IdPregunta, Descripcion, Correcta) VALUES (3, 'Alemania', 0);
+INSERT INTO Respuesta (IdPregunta, Descripcion, Correcta) VALUES (3, 'Italia', 0);
+INSERT INTO Respuesta (IdPregunta, Descripcion, Correcta) VALUES (3, 'España', 1);
+INSERT INTO Respuesta (IdPregunta, Descripcion, Correcta) VALUES (3, 'Países Bajos', 0);
+
+INSERT INTO Pregunta (Descripcion, Activa) VALUES ('¿Qué club ganó la Liga de Campeones 2004-05 tras empatar 3-3 y vencer en los penales?', 1);
+INSERT INTO Respuesta (IdPregunta, Descripcion, Correcta) VALUES (4, 'AC Milan', 0);
+INSERT INTO Respuesta (IdPregunta, Descripcion, Correcta) VALUES (4, 'Juventus', 0);
+INSERT INTO Respuesta (IdPregunta, Descripcion, Correcta) VALUES (4, 'Liverpool', 1);
+INSERT INTO Respuesta (IdPregunta, Descripcion, Correcta) VALUES (4, 'Chelsea', 0);
+
+INSERT INTO Pregunta (Descripcion, Activa) VALUES ('¿A qué equipo derrotó Barcelona en la final de la Liga de Campeones de 2006?', 1);
+INSERT INTO Respuesta (IdPregunta, Descripcion, Correcta) VALUES (5, 'Arsenal', 1);
+INSERT INTO Respuesta (IdPregunta, Descripcion, Correcta) VALUES (5, 'AC Milan', 0);
+INSERT INTO Respuesta (IdPregunta, Descripcion, Correcta) VALUES (5, 'Manchester United', 0);
+INSERT INTO Respuesta (IdPregunta, Descripcion, Correcta) VALUES (5, 'Chelsea', 0);
+
+INSERT INTO Pregunta (Descripcion, Activa) VALUES ('¿Qué club ganó la Liga de Campeones 2006-07?', 1);
+INSERT INTO Respuesta (IdPregunta, Descripcion, Correcta) VALUES (6, 'Liverpool', 0);
+INSERT INTO Respuesta (IdPregunta, Descripcion, Correcta) VALUES (6, 'AC Milan', 1);
+INSERT INTO Respuesta (IdPregunta, Descripcion, Correcta) VALUES (6, 'Barcelona', 0);
+INSERT INTO Respuesta (IdPregunta, Descripcion, Correcta) VALUES (6, 'Inter de Milán', 0);
+
+INSERT INTO Pregunta (Descripcion, Activa) VALUES ('¿Qué equipo ganó la final de la Liga de Campeones de 2008 frente a Chelsea?', 1);
+INSERT INTO Respuesta (IdPregunta, Descripcion, Correcta) VALUES (7, 'Chelsea', 0);
+INSERT INTO Respuesta (IdPregunta, Descripcion, Correcta) VALUES (7, 'Arsenal', 0);
+INSERT INTO Respuesta (IdPregunta, Descripcion, Correcta) VALUES (7, 'Liverpool', 0);
+INSERT INTO Respuesta (IdPregunta, Descripcion, Correcta) VALUES (7, 'Manchester United', 1);
+
+INSERT INTO Pregunta (Descripcion, Activa) VALUES ('¿Qué equipo perdió ante Barcelona en la final de la Liga de Campeones de 2009?', 1);
+INSERT INTO Respuesta (IdPregunta, Descripcion, Correcta) VALUES (8, 'Chelsea', 0);
+INSERT INTO Respuesta (IdPregunta, Descripcion, Correcta) VALUES (8, 'Manchester United', 1);
+INSERT INTO Respuesta (IdPregunta, Descripcion, Correcta) VALUES (8, 'Bayern Múnich', 0);
+INSERT INTO Respuesta (IdPregunta, Descripcion, Correcta) VALUES (8, 'Arsenal', 0);
+
+INSERT INTO Pregunta (Descripcion, Activa) VALUES ('¿Qué club italiano ganó la Liga de Campeones 2009-10?', 1);
+INSERT INTO Respuesta (IdPregunta, Descripcion, Correcta) VALUES (9, 'AC Milan', 0);
+INSERT INTO Respuesta (IdPregunta, Descripcion, Correcta) VALUES (9, 'Roma', 0);
+INSERT INTO Respuesta (IdPregunta, Descripcion, Correcta) VALUES (9, 'Inter de Milán', 1);
+INSERT INTO Respuesta (IdPregunta, Descripcion, Correcta) VALUES (9, 'Juventus', 0);
+
+INSERT INTO Pregunta (Descripcion, Activa) VALUES ('¿Qué selección ganó la Eurocopa de 2012?', 1);
+INSERT INTO Respuesta (IdPregunta, Descripcion, Correcta) VALUES (10, 'Alemania', 0);
+INSERT INTO Respuesta (IdPregunta, Descripcion, Correcta) VALUES (10, 'Italia', 0);
+INSERT INTO Respuesta (IdPregunta, Descripcion, Correcta) VALUES (10, 'Portugal', 0);
+INSERT INTO Respuesta (IdPregunta, Descripcion, Correcta) VALUES (10, 'España', 1);
+
+INSERT INTO Pregunta (Descripcion, Activa) VALUES ('¿Qué club derrotó a Bayern Múnich en la final de la Liga de Campeones de 2012?', 1);
+INSERT INTO Respuesta (IdPregunta, Descripcion, Correcta) VALUES (11, 'Barcelona', 0);
+INSERT INTO Respuesta (IdPregunta, Descripcion, Correcta) VALUES (11, 'Chelsea', 1);
+INSERT INTO Respuesta (IdPregunta, Descripcion, Correcta) VALUES (11, 'Real Madrid', 0);
+INSERT INTO Respuesta (IdPregunta, Descripcion, Correcta) VALUES (11, 'Manchester United', 0);
+
+INSERT INTO Pregunta (Descripcion, Activa) VALUES ('¿Qué club ganó la Liga de Campeones 2012-13?', 1);
+INSERT INTO Respuesta (IdPregunta, Descripcion, Correcta) VALUES (12, 'Borussia Dortmund', 0);
+INSERT INTO Respuesta (IdPregunta, Descripcion, Correcta) VALUES (12, 'Barcelona', 0);
+INSERT INTO Respuesta (IdPregunta, Descripcion, Correcta) VALUES (12, 'Bayern Múnich', 1);
+INSERT INTO Respuesta (IdPregunta, Descripcion, Correcta) VALUES (12, 'Real Madrid', 0);
+
+INSERT INTO Pregunta (Descripcion, Activa) VALUES ('¿Qué equipo fue derrotado por Real Madrid en la final de la Liga de Campeones de 2014?', 1);
+INSERT INTO Respuesta (IdPregunta, Descripcion, Correcta) VALUES (13, 'Atlético de Madrid', 1);
+INSERT INTO Respuesta (IdPregunta, Descripcion, Correcta) VALUES (13, 'Bayern Múnich', 0);
+INSERT INTO Respuesta (IdPregunta, Descripcion, Correcta) VALUES (13, 'Chelsea', 0);
+INSERT INTO Respuesta (IdPregunta, Descripcion, Correcta) VALUES (13, 'Juventus', 0);
+
+INSERT INTO Pregunta (Descripcion, Activa) VALUES ('¿Qué selección ganó la Eurocopa de 2016?', 1);
+INSERT INTO Respuesta (IdPregunta, Descripcion, Correcta) VALUES (14, 'Francia', 0);
+INSERT INTO Respuesta (IdPregunta, Descripcion, Correcta) VALUES (14, 'Alemania', 0);
+INSERT INTO Respuesta (IdPregunta, Descripcion, Correcta) VALUES (14, 'España', 0);
+INSERT INTO Respuesta (IdPregunta, Descripcion, Correcta) VALUES (14, 'Portugal', 1);
+
+INSERT INTO Pregunta (Descripcion, Activa) VALUES ('¿Qué equipo fue subcampeón ante Liverpool en la final de la Liga de Campeones de 2019?', 1);
+INSERT INTO Respuesta (IdPregunta, Descripcion, Correcta) VALUES (15, 'Ajax', 0);
+INSERT INTO Respuesta (IdPregunta, Descripcion, Correcta) VALUES (15, 'Manchester City', 0);
+INSERT INTO Respuesta (IdPregunta, Descripcion, Correcta) VALUES (15, 'Tottenham', 1);
+INSERT INTO Respuesta (IdPregunta, Descripcion, Correcta) VALUES (15, 'Barcelona', 0);
+
+INSERT INTO Pregunta (Descripcion, Activa) VALUES ('¿Qué club ganó la Liga de Campeones 2019-20?', 1);
+INSERT INTO Respuesta (IdPregunta, Descripcion, Correcta) VALUES (16, 'Bayern Múnich', 1);
+INSERT INTO Respuesta (IdPregunta, Descripcion, Correcta) VALUES (16, 'Paris Saint-Germain', 0);
+INSERT INTO Respuesta (IdPregunta, Descripcion, Correcta) VALUES (16, 'Liverpool', 0);
+INSERT INTO Respuesta (IdPregunta, Descripcion, Correcta) VALUES (16, 'Real Madrid', 0);
+
+INSERT INTO Pregunta (Descripcion, Activa) VALUES ('¿Qué selección ganó la Eurocopa 2020, disputada en 2021?', 1);
+INSERT INTO Respuesta (IdPregunta, Descripcion, Correcta) VALUES (17, 'Inglaterra', 0);
+INSERT INTO Respuesta (IdPregunta, Descripcion, Correcta) VALUES (17, 'Italia', 1);
+INSERT INTO Respuesta (IdPregunta, Descripcion, Correcta) VALUES (17, 'España', 0);
+INSERT INTO Respuesta (IdPregunta, Descripcion, Correcta) VALUES (17, 'Francia', 0);
+
+INSERT INTO Pregunta (Descripcion, Activa) VALUES ('¿Qué equipo perdió ante Chelsea en la final de la Liga de Campeones de 2021?', 1);
+INSERT INTO Respuesta (IdPregunta, Descripcion, Correcta) VALUES (18, 'Real Madrid', 0);
+INSERT INTO Respuesta (IdPregunta, Descripcion, Correcta) VALUES (18, 'Paris Saint-Germain', 0);
+INSERT INTO Respuesta (IdPregunta, Descripcion, Correcta) VALUES (18, 'Bayern Múnich', 0);
+INSERT INTO Respuesta (IdPregunta, Descripcion, Correcta) VALUES (18, 'Manchester City', 1);
+
+INSERT INTO Pregunta (Descripcion, Activa) VALUES ('¿Qué club ganó la Liga de Campeones 2021-22?', 1);
+INSERT INTO Respuesta (IdPregunta, Descripcion, Correcta) VALUES (19, 'Liverpool', 0);
+INSERT INTO Respuesta (IdPregunta, Descripcion, Correcta) VALUES (19, 'Chelsea', 0);
+INSERT INTO Respuesta (IdPregunta, Descripcion, Correcta) VALUES (19, 'Real Madrid', 1);
+INSERT INTO Respuesta (IdPregunta, Descripcion, Correcta) VALUES (19, 'Manchester City', 0);
+
+INSERT INTO Pregunta (Descripcion, Activa) VALUES ('¿Qué club ganó la Liga de Campeones 2022-23 y consiguió su primer título en la competición?', 1);
+INSERT INTO Respuesta (IdPregunta, Descripcion, Correcta) VALUES (20, 'Manchester City', 1);
+INSERT INTO Respuesta (IdPregunta, Descripcion, Correcta) VALUES (20, 'Inter de Milán', 0);
+INSERT INTO Respuesta (IdPregunta, Descripcion, Correcta) VALUES (20, 'Real Madrid', 0);
+INSERT INTO Respuesta (IdPregunta, Descripcion, Correcta) VALUES (20, 'Bayern Múnich', 0);
 
 -- 3. PROCEDIMIENTOS ALMACENADOS: ROLES
 
