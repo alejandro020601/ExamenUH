@@ -1,33 +1,43 @@
-﻿<%@ Page Language="C#" AutoEventWireup="true" CodeBehind="Inicio.aspx.cs" Inherits="Banco.CapaPresentacion.Inicio" %>
+﻿<%@ Page Title="Inicio" Language="C#" MasterPageFile="~/Site.Master" AutoEventWireup="true" CodeBehind="Inicio.aspx.cs" Inherits="Banco.CapaPresentacion.Inicio" %>
+<asp:Content ID="ContenidoInicio" ContentPlaceHolderID="MainContent" runat="server">
+    <h1 class="page-heading"><asp:Label ID="lblBienvenida" runat="server" /></h1>
+    <p class="page-subtitle">Desde aqui puedes comenzar un examen o revisar tus resultados.</p>
 
-<!DOCTYPE html>
-
-<html xmlns="http://www.w3.org/1999/xhtml">
-<head runat="server">
-<meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
-    <title>Inicio</title>
-        <link rel="stylesheet" type="text/css" href="/css/Estilos.css">
-
-</head>
-<body>
-    <form id="form1" runat="server">
-        <div>
-                       <ul>
-  <li><a class="active" href="inicio.aspx">Inicio </a></li>
-  <li><a href="Clientes.aspx">Clientes</a></li>
-  <li><a href="#contact">Contactos</a></li>
-  <li><a href="#about">Ayuda</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </li>
-</ul>
-            <div>
-            <h2>    <asp:Label ID="lblnombre" runat="server" Text=""></asp:Label> </h2>
+    <asp:PlaceHolder ID="phEstudiante" runat="server">
+        <div class="grid-two">
+            <div class="panel">
+                <div class="stat"><strong>Examen</strong><span>20 preguntas disponibles en el banco. Cada intento utiliza una variante aleatoria de 10 preguntas.</span></div>
+                <div class="action-row">
+                    <asp:Button ID="btnComenzar" runat="server" CssClass="button" Text="Comenzar examen" OnClick="btnComenzar_Click" />
+                </div>
+                <asp:Label ID="lblMensaje" runat="server" CssClass="message" />
             </div>
-        <div>
-
-            <asp:Image ID="Image1" runat="server" Height="525px" ImageUrl="~/Imagenes/fondos institucionales_Mesa de trabajo 1 copia 4.png" Width="568px" />
+            <div class="panel">
+                <h2>Mis resultados</h2>
+                <p class="muted">Consulta tus intentos anteriores, notas y respuestas incorrectas.</p>
+                <div class="action-row"><a class="button button-secondary" href="Historial.aspx">Ver historial</a></div>
+            </div>
         </div>
-            <div>
-                <asp:ImageButton ID="ImageButton1" runat="server" ImageUrl="~/Imagenes/homeicono.png"  Height="57px" OnClick="ImageButton1_Click" Width="75px" /> 
+    </asp:PlaceHolder>
+
+    <asp:PlaceHolder ID="phAdministrador" runat="server" Visible="false">
+        <div class="panel">
+            <h2>Administracion de la plataforma</h2>
+            <p class="muted">Administra los catalogos, usuarios y banco de preguntas. Tambien puedes consultar el historial de todos los intentos.</p>
+            <div class="grid-two">
+                <div>
+                    <h3>Catalogos</h3>
+                    <p><a href="Admin/Roles.aspx">Roles</a></p>
+                    <p><a href="Admin/Tipos.aspx">Tipos de persona</a></p>
+                    <p><a href="Admin/Personas.aspx">Personas</a></p>
+                </div>
+                <div>
+                    <h3>Accesos y preguntas</h3>
+                    <p><a href="Admin/Usuarios.aspx">Usuarios</a></p>
+                    <p><a href="Admin/Preguntas.aspx">Preguntas y respuestas</a></p>
+                    <p><a href="Historial.aspx">Historial de intentos</a></p>
+                </div>
             </div>
-    </form>
-</body>
-</html>
+        </div>
+    </asp:PlaceHolder>
+</asp:Content>
