@@ -1,11 +1,10 @@
 ﻿namespace Banco.CapaPresentacion
 {
-    public partial class Inicio
+    public partial class Login
     {
-        protected global::System.Web.UI.WebControls.Label lblBienvenida;
-        protected global::System.Web.UI.WebControls.PlaceHolder phEstudiante;
-        protected global::System.Web.UI.WebControls.Button btnComenzar;
+        protected global::System.Web.UI.WebControls.TextBox txtCorreo;
+        protected global::System.Web.UI.WebControls.TextBox txtClave;
         protected global::System.Web.UI.WebControls.Label lblMensaje;
-        protected global::System.Web.UI.WebControls.PlaceHolder phAdministrador;
+        protected global::System.Web.UI.WebControls.Button btnIngresar;
     }
 }
