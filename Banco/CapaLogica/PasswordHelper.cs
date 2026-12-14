@@ -12,7 +12,7 @@ namespace Banco.CapaLogica
             SHA256 sha = SHA256.Create();
             byte[] datos = Encoding.UTF8.GetBytes(clave);
             byte[] resultado = sha.ComputeHash(datos);
-            sha.Close();
+            sha.Dispose();
             return System.Convert.ToBase64String(resultado);
         }
 
