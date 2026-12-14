@@ -109,7 +109,7 @@ namespace Banco.CapaPresentacion
             {
                 GuardarRespuestaActual();
                 int indice = Convert.ToInt32(Session["IndicePregunta"]);
-                //if (indice > 0) Session["IndicePregunta"] = indice - 1;
+                if (indice > 0) Session["IndicePregunta"] = indice - 1;
                 CargarPregunta();
             }
             catch (Exception)
