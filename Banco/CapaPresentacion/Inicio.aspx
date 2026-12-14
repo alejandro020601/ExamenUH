@@ -1,4 +1,4 @@
-﻿<%@ Page Title="Inicio" Language="C#" MasterPageFile="~/Site.Master" AutoEventWireup="true" CodeBehind="Inicio.aspx.cs" Inherits="Banco.CapaPresentacion.Inicio" %>
+<%@ Page Title="Inicio" Language="C#" MasterPageFile="~/Site.Master" AutoEventWireup="true" CodeBehind="Inicio.aspx.cs" Inherits="Banco.CapaPresentacion.Inicio" %>
 <asp:Content ID="ContenidoInicio" ContentPlaceHolderID="MainContent" runat="server">
     <h1 class="page-heading"><asp:Label ID="lblBienvenida" runat="server" /></h1>
     <p class="page-subtitle">Desde aqui puedes comenzar un examen o revisar tus resultados.</p>

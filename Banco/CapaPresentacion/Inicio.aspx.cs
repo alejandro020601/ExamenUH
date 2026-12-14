@@ -1,4 +1,4 @@
-﻿using Banco.CapaLogica;
+using Banco.CapaLogica;
 using System;
 
 namespace Banco.CapaPresentacion
