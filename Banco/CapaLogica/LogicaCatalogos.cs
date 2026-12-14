@@ -6,6 +6,8 @@ using System.Data.SqlClient;
 
 namespace Banco.CapaLogica
 {
+    // En esta clase se encuentran las operaciones de los catalogos.
+    // Cada metodo llama directamente a un procedimiento almacenado.
     public class LogicaCatalogos
     {
         public static List<Rol> ListarRoles()

@@ -1,10 +1,11 @@
-﻿using Banco.CapaDatos.Entidades;
+using Banco.CapaDatos.Entidades;
 using System;
 using System.Data;
 using System.Data.SqlClient;
 
 namespace Banco.CapaLogica
 {
+    // Comprueba los datos que se escriben en el formulario de inicio de sesion.
     public class LogicaUsuarios
     {
         public static UsuarioSesion Autenticar(string correo, string clave)

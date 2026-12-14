@@ -3,6 +3,8 @@ using System.Text;
 
 namespace Banco.CapaLogica
 {
+    /*Esta clase se mantiene pequena porque las instrucciones del proyecto
+    dicen que no hay que guardar las claves en texto plano.*/
     public class PasswordHelper
     {
         public static string CrearHash(string clave)

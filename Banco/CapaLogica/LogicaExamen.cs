@@ -6,6 +6,7 @@ using System.Data.SqlClient;
 
 namespace Banco.CapaLogica
 {
+    // Contiene las operaciones necesarias para realizar y calificar un examen.
     public class LogicaExamen
     {
         public static int ObtenerIntentoActivo(int idUsuario)
