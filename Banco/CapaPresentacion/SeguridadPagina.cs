@@ -3,6 +3,7 @@ using System.Web.UI;
 
 namespace Banco.CapaPresentacion
 {
+
     public class SeguridadPagina
     {
         public static bool ValidarAdministrador(Page pagina)
