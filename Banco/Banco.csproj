@@ -109,7 +109,6 @@
     <Compile Include="CapaLogica\Usuarios_Logica.cs" />
     <Compile Include="CapaPresentacion\Clientes.aspx.cs">
       <DependentUpon>Clientes.aspx</DependentUpon>
-      <SubType>ASPXCodeBehind</SubType>
     </Compile>
     <Compile Include="CapaPresentacion\Clientes.aspx.designer.cs">
       <DependentUpon>Clientes.aspx</DependentUpon>
@@ -123,35 +122,30 @@
     </Compile>
     <Compile Include="CapaPresentacion\Menu.aspx.cs">
       <DependentUpon>Menu.aspx</DependentUpon>
-      <SubType>ASPXCodeBehind</SubType>
     </Compile>
     <Compile Include="CapaPresentacion\Menu.aspx.designer.cs">
       <DependentUpon>Menu.aspx</DependentUpon>
     </Compile>
     <Compile Include="CapaPresentacion\Notafinal.aspx.cs">
       <DependentUpon>Notafinal.aspx</DependentUpon>
-      <SubType>ASPXCodeBehind</SubType>
     </Compile>
     <Compile Include="CapaPresentacion\Notafinal.aspx.designer.cs">
       <DependentUpon>Notafinal.aspx</DependentUpon>
     </Compile>
     <Compile Include="CapaPresentacion\Preguntas.aspx.cs">
       <DependentUpon>Preguntas.aspx</DependentUpon>
-      <SubType>ASPXCodeBehind</SubType>
     </Compile>
     <Compile Include="CapaPresentacion\Preguntas.aspx.designer.cs">
       <DependentUpon>Preguntas.aspx</DependentUpon>
     </Compile>
     <Compile Include="CapaPresentacion\WebForm1.aspx.cs">
       <DependentUpon>WebForm1.aspx</DependentUpon>
-      <SubType>ASPXCodeBehind</SubType>
     </Compile>
     <Compile Include="CapaPresentacion\WebForm1.aspx.designer.cs">
       <DependentUpon>WebForm1.aspx</DependentUpon>
     </Compile>
     <Compile Include="Login.aspx.cs">
       <DependentUpon>Login.aspx</DependentUpon>
-      <SubType>ASPXCodeBehind</SubType>
     </Compile>
     <Compile Include="Login.aspx.designer.cs">
       <DependentUpon>Login.aspx</DependentUpon>
