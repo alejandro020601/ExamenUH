@@ -6,8 +6,7 @@ namespace Banco
     {
         protected void Page_Load(object sender, EventArgs e)
         {
-            Response.Redirect("~/CapaPresentacion/Login.aspx", false);
-            Context.ApplicationInstance.CompleteRequest();
+            Response.Redirect("~/CapaPresentacion/Login.aspx");
         }
     }
 }
