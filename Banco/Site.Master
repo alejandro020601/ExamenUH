@@ -1,0 +1,44 @@
+<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Site.Master.cs" Inherits="Banco.CapaPresentacion.SiteMaster" %>
+<!DOCTYPE html>
+<html lang="es">
+<head runat="server">
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Plataforma de examenes</title>
+    <link href="<%= ResolveUrl("~/Content/estilos.css") %>" rel="stylesheet" type="text/css" />
+</head>
+<body>
+    <form id="form1" runat="server">
+        <asp:PlaceHolder ID="phNavegacion" runat="server">
+            <div class="topbar">
+                <div class="topbar-inner">
+                    <a class="brand" href="<%= ResolveUrl("~/CapaPresentacion/Inicio.aspx") %>">
+                        <span class="brand-mark">E</span>
+                        <span>Examen<span class="brand-light">App</span></span>
+                    </a>
+                    <div class="main-nav">
+                        <a href="<%= ResolveUrl("~/CapaPresentacion/Inicio.aspx") %>">Inicio</a>
+                        <a href="<%= ResolveUrl("~/CapaPresentacion/Historial.aspx") %>">Historial</a>
+                        <asp:PlaceHolder ID="phAdmin" runat="server">
+                            <a href="<%= ResolveUrl("~/CapaPresentacion/Admin/Roles.aspx") %>">Roles</a>
+                            <a href="<%= ResolveUrl("~/CapaPresentacion/Admin/Tipos.aspx") %>">Tipos</a>
+                            <a href="<%= ResolveUrl("~/CapaPresentacion/Admin/Personas.aspx") %>">Personas</a>
+                            <a href="<%= ResolveUrl("~/CapaPresentacion/Admin/Usuarios.aspx") %>">Usuarios</a>
+                            <a href="<%= ResolveUrl("~/CapaPresentacion/Admin/Preguntas.aspx") %>">Preguntas</a>
+                        </asp:PlaceHolder>
+                    </div>
+                    <div class="user-menu">
+                        <span class="user-name"><asp:Label ID="lblNombre" runat="server" /></span>
+                        <asp:LinkButton ID="btnCerrarSesion" runat="server" CssClass="logout-link" OnClick="btnCerrarSesion_Click">Salir</asp:LinkButton>
+                    </div>
+                </div>
+            </div>
+        </asp:PlaceHolder>
+
+        <div class="main-container">
+            <asp:ContentPlaceHolder ID="MainContent" runat="server" />
+        </div>
+        <div class="site-footer">Plataforma de examenes</div>
+    </form>
+</body>
+</html>
